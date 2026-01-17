@@ -1,0 +1,588 @@
+{
+  "staffs": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "drjane",
+      "password": "doc123",
+      "role": "clinician"
+    },
+    {
+      "id": "3",
+      "username": "reception1",
+      "password": "reception123",
+      "role": "reception"
+    },
+    {
+      "id": "4",
+      "username": "drsmith",
+      "password": "docsmith",
+      "role": "clinician"
+    },
+    {
+      "id": "5",
+      "username": "drlee",
+      "password": "drl33",
+      "role": "clinician"
+    }
+  ],
+  "patients": [
+    {
+      "id": "1",
+      "firstName": "Olivia",
+      "lastName": "Johnson",
+      "gender": "female",
+      "dob": "1990-05-22",
+      "notes": "Allergic to penicillin"
+    },
+    {
+      "id": "2",
+      "firstName": "Noah",
+      "lastName": "Smith",
+      "gender": "male",
+      "dob": "1993-07-30",
+      "notes": ""
+    },
+    {
+      "id": "3",
+      "firstName": "Emma",
+      "lastName": "Williams",
+      "gender": "female",
+      "dob": "1989-08-05",
+      "notes": ""
+    },
+    {
+      "id": "4",
+      "firstName": "Liam",
+      "lastName": "Brown",
+      "gender": "male",
+      "dob": "1995-02-28",
+      "notes": ""
+    },
+    {
+      "id": "5",
+      "firstName": "Ava",
+      "lastName": "Jones",
+      "gender": "female",
+      "dob": "1996-06-12",
+      "notes": "Allergic to penicillin"
+    },
+    {
+      "id": "6",
+      "firstName": "Mason",
+      "lastName": "Miller",
+      "gender": "male",
+      "dob": "1984-06-27",
+      "notes": ""
+    },
+    {
+      "id": "7",
+      "firstName": "Sophia",
+      "lastName": "Davis",
+      "gender": "female",
+      "dob": "1979-12-18",
+      "notes": ""
+    },
+    {
+      "id": "8",
+      "firstName": "James",
+      "lastName": "Garcia",
+      "gender": "male",
+      "dob": "1979-07-12",
+      "notes": ""
+    },
+    {
+      "id": "9",
+      "firstName": "Isabella",
+      "lastName": "Rodriguez",
+      "gender": "female",
+      "dob": "1984-03-23",
+      "notes": "Allergic to penicillin"
+    },
+    {
+      "id": "10",
+      "firstName": "Benjamin",
+      "lastName": "Wilson",
+      "gender": "male",
+      "dob": "1985-09-02",
+      "notes": ""
+    },
+    {
+      "id": "11",
+      "firstName": "Mia",
+      "lastName": "Martinez",
+      "gender": "female",
+      "dob": "1982-12-15",
+      "notes": ""
+    },
+    {
+      "id": "12",
+      "firstName": "Lucas",
+      "lastName": "Anderson",
+      "gender": "male",
+      "dob": "2004-06-05",
+      "notes": ""
+    },
+    {
+      "id": "13",
+      "firstName": "Charlotte",
+      "lastName": "Taylor",
+      "gender": "female",
+      "dob": "1995-10-26",
+      "notes": "Allergic to penicillin"
+    },
+    {
+      "id": "14",
+      "firstName": "Henry",
+      "lastName": "Thomas",
+      "gender": "male",
+      "dob": "1991-03-30",
+      "notes": ""
+    },
+    {
+      "id": "15",
+      "firstName": "Amelia",
+      "lastName": "Hernandez",
+      "gender": "female",
+      "dob": "1978-05-10",
+      "notes": ""
+    },
+    {
+      "id": "16",
+      "firstName": "Alexander",
+      "lastName": "Moore",
+      "gender": "male",
+      "dob": "1994-10-25",
+      "notes": ""
+    },
+    {
+      "id": "17",
+      "firstName": "Evelyn",
+      "lastName": "Martin",
+      "gender": "female",
+      "dob": "1984-07-24",
+      "notes": "Allergic to penicillin"
+    },
+    {
+      "id": "18",
+      "firstName": "Michael",
+      "lastName": "Jackson",
+      "gender": "male",
+      "dob": "1995-03-20",
+      "notes": ""
+    },
+    {
+      "id": "19",
+      "firstName": "Harper",
+      "lastName": "Thompson",
+      "gender": "female",
+      "dob": "1990-01-26",
+      "notes": ""
+    },
+    {
+      "id": "20",
+      "firstName": "Elijah",
+      "lastName": "White",
+      "gender": "male",
+      "dob": "1998-09-09",
+      "notes": ""
+    },
+    {
+      "id": "21",
+      "firstName": "Abigail",
+      "lastName": "Lopez",
+      "gender": "female",
+      "dob": "2004-09-14",
+      "notes": "Allergic to penicillin"
+    },
+    {
+      "id": "22",
+      "firstName": "Daniel",
+      "lastName": "Lee",
+      "gender": "male",
+      "dob": "1976-01-24",
+      "notes": ""
+    },
+    {
+      "id": "23",
+      "firstName": "Emily",
+      "lastName": "Gonzalez",
+      "gender": "female",
+      "dob": "1983-12-14",
+      "notes": ""
+    },
+    {
+      "id": "24",
+      "firstName": "Logan",
+      "lastName": "Harris",
+      "gender": "male",
+      "dob": "1984-04-17",
+      "notes": ""
+    },
+    {
+      "id": "25",
+      "firstName": "Grace",
+      "lastName": "Clark",
+      "gender": "female",
+      "dob": "1976-06-09",
+      "notes": "Allergic to penicillin"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1",
+      "patientId": "4",
+      "staffId": "4",
+      "startTime": "2025-10-14T01:45:00.000Z",
+      "endTime": "2025-10-14T02:00:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Flu symptoms",
+      "notes": "Bring previous reports"
+    },
+    {
+      "id": "2",
+      "patientId": "5",
+      "staffId": "4",
+      "startTime": "2025-10-15T08:00:00.000Z",
+      "endTime": "2025-10-15T08:15:00.000Z",
+      "status": "COMPLETED",
+      "reason": "Routine check-up",
+      "notes": "Bring previous reports"
+    },
+    {
+      "id": "3",
+      "patientId": "7",
+      "staffId": "5",
+      "startTime": "2025-10-16T04:00:00.000Z",
+      "endTime": "2025-10-16T04:15:00.000Z",
+      "status": "COMPLETED",
+      "reason": "Allergy consultation",
+      "notes": ""
+    },
+    {
+      "id": "4",
+      "patientId": "25",
+      "staffId": "5",
+      "startTime": "2025-10-17T07:45:00.000Z",
+      "endTime": "2025-10-17T08:00:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Headache assessment",
+      "notes": ""
+    },
+    {
+      "id": "5",
+      "patientId": "3",
+      "staffId": "4",
+      "startTime": "2025-10-18T09:45:00.000Z",
+      "endTime": "2025-10-18T10:00:00.000Z",
+      "status": "COMPLETED",
+      "reason": "Prescription renewal",
+      "notes": "Bring previous reports"
+    },
+    {
+      "id": "6",
+      "patientId": "4",
+      "staffId": "2",
+      "startTime": "2025-10-19T02:15:00.000Z",
+      "endTime": "2025-10-19T02:30:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Skin rash",
+      "notes": ""
+    },
+    {
+      "id": "7",
+      "patientId": "22",
+      "staffId": "5",
+      "startTime": "2025-10-20T03:30:00.000Z",
+      "endTime": "2025-10-20T03:45:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Annual physical",
+      "notes": ""
+    },
+    {
+      "id": "8",
+      "patientId": "11",
+      "staffId": "5",
+      "startTime": "2025-10-21T09:00:00.000Z",
+      "endTime": "2025-10-21T09:15:00.000Z",
+      "status": "COMPLETED",
+      "reason": "Blood test review",
+      "notes": ""
+    },
+    {
+      "id": "9",
+      "patientId": "20",
+      "staffId": "5",
+      "startTime": "2025-10-22T06:45:00.000Z",
+      "endTime": "2025-10-22T07:00:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Back pain evaluation",
+      "notes": "Bring previous reports"
+    },
+    {
+      "id": "10",
+      "patientId": "19",
+      "staffId": "4",
+      "startTime": "2025-10-23T03:00:00.000Z",
+      "endTime": "2025-10-23T03:15:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Routine check-up",
+      "notes": ""
+    },
+    {
+      "id": "11",
+      "patientId": "25",
+      "staffId": "2",
+      "startTime": "2025-10-24T04:00:00.000Z",
+      "endTime": "2025-10-24T04:15:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Flu symptoms",
+      "notes": ""
+    },
+    {
+      "id": "12",
+      "patientId": "17",
+      "staffId": "2",
+      "startTime": "2025-10-25T02:30:00.000Z",
+      "endTime": "2025-10-25T02:45:00.000Z",
+      "status": "COMPLETED",
+      "reason": "Allergy consultation",
+      "notes": ""
+    },
+    {
+      "id": "13",
+      "patientId": "25",
+      "staffId": "2",
+      "startTime": "2025-10-26T06:15:00.000Z",
+      "endTime": "2025-10-26T06:30:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Headache assessment",
+      "notes": "Bring previous reports"
+    },
+    {
+      "id": "14",
+      "patientId": "23",
+      "staffId": "2",
+      "startTime": "2025-10-27T02:30:00.000Z",
+      "endTime": "2025-10-27T02:45:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Routine check-up",
+      "notes": ""
+    },
+    {
+      "id": "15",
+      "patientId": "7",
+      "staffId": "4",
+      "startTime": "2025-10-28T04:30:00.000Z",
+      "endTime": "2025-10-28T04:45:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Blood test review",
+      "notes": ""
+    },
+    {
+      "id": "16",
+      "patientId": "1",
+      "staffId": "4",
+      "startTime": "2025-10-29T08:15:00.000Z",
+      "endTime": "2025-10-29T08:30:00.000Z",
+      "status": "COMPLETED",
+      "reason": "Routine check-up",
+      "notes": ""
+    },
+    {
+      "id": "17",
+      "patientId": "2",
+      "staffId": "2",
+      "startTime": "2025-10-30T06:45:00.000Z",
+      "endTime": "2025-10-30T07:00:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Back pain evaluation",
+      "notes": "Bring previous reports"
+    },
+    {
+      "id": "18",
+      "patientId": "2",
+      "staffId": "5",
+      "startTime": "2025-10-31T07:45:00.000Z",
+      "endTime": "2025-10-31T08:00:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Routine check-up",
+      "notes": ""
+    },
+    {
+      "id": "19",
+      "patientId": "18",
+      "staffId": "5",
+      "startTime": "2025-11-01T03:00:00.000Z",
+      "endTime": "2025-11-01T03:15:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Flu symptoms",
+      "notes": ""
+    },
+    {
+      "id": "20",
+      "patientId": "23",
+      "staffId": "4",
+      "startTime": "2025-11-02T08:45:00.000Z",
+      "endTime": "2025-11-02T09:00:00.000Z",
+      "status": "CANCELED",
+      "reason": "Flu symptoms",
+      "notes": ""
+    },
+    {
+      "id": "21",
+      "patientId": "24",
+      "staffId": "4",
+      "startTime": "2025-11-03T09:45:00.000Z",
+      "endTime": "2025-11-03T10:00:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Allergy consultation",
+      "notes": ""
+    },
+    {
+      "id": "22",
+      "patientId": "5",
+      "staffId": "4",
+      "startTime": "2025-11-04T02:15:00.000Z",
+      "endTime": "2025-11-04T02:30:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Headache assessment",
+      "notes": "Bring previous reports"
+    },
+    {
+      "id": "23",
+      "patientId": "2",
+      "staffId": "4",
+      "startTime": "2025-11-05T03:15:00.000Z",
+      "endTime": "2025-11-05T03:30:00.000Z",
+      "status": "COMPLETED",
+      "reason": "Blood test review",
+      "notes": ""
+    },
+    {
+      "id": "24",
+      "patientId": "17",
+      "staffId": "5",
+      "startTime": "2025-11-06T08:15:00.000Z",
+      "endTime": "2025-11-06T08:30:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Skin rash",
+      "notes": ""
+    },
+    {
+      "id": "25",
+      "patientId": "14",
+      "staffId": "4",
+      "startTime": "2025-11-07T03:15:00.000Z",
+      "endTime": "2025-11-07T03:30:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Annual physical",
+      "notes": ""
+    },
+    {
+      "id": "26",
+      "patientId": "2",
+      "staffId": "4",
+      "startTime": "2025-11-08T06:45:00.000Z",
+      "endTime": "2025-11-08T07:00:00.000Z",
+      "status": "COMPLETED",
+      "reason": "Back pain evaluation",
+      "notes": "Bring previous reports"
+    },
+    {
+      "id": "27",
+      "patientId": "3",
+      "staffId": "5",
+      "startTime": "2025-11-09T04:45:00.000Z",
+      "endTime": "2025-11-09T05:00:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Headache assessment",
+      "notes": ""
+    },
+    {
+      "id": "28",
+      "patientId": "15",
+      "staffId": "2",
+      "startTime": "2025-11-10T02:45:00.000Z",
+      "endTime": "2025-11-10T03:00:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Routine check-up",
+      "notes": ""
+    },
+    {
+      "id": "29",
+      "patientId": "18",
+      "staffId": "2",
+      "startTime": "2025-11-11T02:15:00.000Z",
+      "endTime": "2025-11-11T02:30:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Blood test review",
+      "notes": "Bring previous reports"
+    },
+    {
+      "id": "30",
+      "patientId": "7",
+      "staffId": "2",
+      "startTime": "2025-11-12T09:00:00.000Z",
+      "endTime": "2025-11-12T09:15:00.000Z",
+      "status": "COMPLETED",
+      "reason": "Flu symptoms",
+      "notes": ""
+    },
+    {
+      "id": "31",
+      "patientId": "24",
+      "staffId": "5",
+      "startTime": "2025-11-13T06:15:00.000Z",
+      "endTime": "2025-11-13T06:30:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Allergy consultation",
+      "notes": ""
+    },
+    {
+      "id": "32",
+      "patientId": "3",
+      "staffId": "5",
+      "startTime": "2025-11-14T01:15:00.000Z",
+      "endTime": "2025-11-14T01:30:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Prescription renewal",
+      "notes": "Bring previous reports"
+    },
+    {
+      "id": "33",
+      "patientId": "3",
+      "staffId": "2",
+      "startTime": "2025-11-15T03:00:00.000Z",
+      "endTime": "2025-11-15T03:15:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Skin rash",
+      "notes": ""
+    },
+    {
+      "id": "34",
+      "patientId": "7",
+      "staffId": "5",
+      "startTime": "2025-11-16T08:45:00.000Z",
+      "endTime": "2025-11-16T09:00:00.000Z",
+      "status": "COMPLETED",
+      "reason": "Allergy consultation",
+      "notes": ""
+    },
+    {
+      "id": "35",
+      "patientId": "22",
+      "staffId": "5",
+      "startTime": "2025-11-17T03:45:00.000Z",
+      "endTime": "2025-11-17T04:00:00.000Z",
+      "status": "SCHEDULED",
+      "reason": "Headache assessment",
+      "notes": "Bring previous reports"
+    }
+  ]
+}
